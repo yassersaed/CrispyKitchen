@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Reserve a Table</title>
+
+  <!-- Bootstrap-->
+  <link rel="stylesheet" href="css/bootstrap.css">
+
+  <style>
+    body {
+      font-family: 'Arial';
+      background-color: whitesmoke;
+    }
+
+    .reservation-form {
+      background-color: white;
+      border-radius: 10px;
+      padding: 90px;
+      box-shadow: 0 0 20px darkgray;
+      margin: auto;
+    }
+
+    .form-title {
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .btn-submit {
+      background-color: black;
+      color: white;
+      padding: 10px 30px;
+      font-weight: bold;
+      border: none;
+    }
+
+    .btn-submit:hover {
+      background-color: gray;
+      color: white;
+    }
+
+    /* Navbar */
+    .navbar-custom {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 26px;
+      color: black;
+    }
+
+    .navbar-custom nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #666;
+      font-weight: 500;
+      font-size: 18px;
+    }
+
+    .navbar-custom nav a.active {
+      color: red;
+    }
+
+    .btn-reserve {
+      background-color: red;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar-custom">
+    <div class="logo">Crispy Kitchen</div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="story.html">Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="updates.html">Our Updates</a>
+      <a href="ourchief.html">Our Chief</a>
+      <a href="career.html">Career</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="reservation-form row">
+    <div class="col-lg-7">
+      <h2 class="form-title">Reserve a table</h2>
+      <form>
+        <div class="row mb-3">
+          <div class="col">
+            <label>Full Name</label>
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="col">
+            <label>Email Address</label>
+            <input type="email" class="form-control" placeholder="your@email.com" required>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <label>Phone Number</label>
+            <input type="tel" class="form-control" placeholder="123-456-7890" required>
+          </div>
+          <div class="col">
+            <label>Number of persons</label>
+            <input type="number" class="form-control" placeholder="12 persons minimum" min="1" max="12" value="1"
+              required>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <label>Date</label>
+            <input type="date" class="form-control" required>
+          </div>
+          <div class="col">
+            <label>Time</label>
+            <select class="form-control" required>
+              <option>5:00 PM</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label>Special Request</label>
+          <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-submit mt-2">SUBMIT REQUEST</button>
+      </form>
+    </div>
+
+    <div class="col-lg-5 d-none d-lg-block">
+      <img src="images/formbackground.jpg" alt="Reservation" class="img-fluid rounded">
+    </div>
+  </div>
+
+  <!-- Local Bootstrap JS -->
+  <script src="js/bootstrap.js"></script>
+  <script src="js/jquery-3.7.1.js"></script>
+  <script src="js/popper.min.js"></script>
+</body>
+
+</html>

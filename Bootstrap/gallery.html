@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>gallery</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body{
+            background-color: whitesmoke;
+        }
+        .headline h1 {
+            text-align: center;
+            font-weight: bolder;
+        }
+
+        .headline p {
+            font-size: 30px;
+            font-weight: 100;
+            margin: 20px 40px 50px 40px;
+            text-align: center;
+        }
+
+        .dish {
+            background-color: bisque;
+            box-shadow: inset;
+            display: flex;
+            text-align: left;
+            margin: 20px 40px 20px 40px;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .dish img {
+
+            width: 600px;
+            height: auto;
+            transition: transform 0.4s ease;
+        }
+
+        .dish img:hover {
+            transform: scale(0.9);
+        }
+        
+        .dish p{
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-custom">
+        <div class="logo">Crispy Kitchen</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="story.html">Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="updates.html">Our Updates</a>
+            <a href="ourchief.html">Our Chief</a>
+            <a href="career.html">Career</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="Reservation.html">
+            <button class="btn-reserve">Reserve Now</button>
+        </a>
+    </header>
+
+
+
+    <div class="headline">
+        <h1>Our Gallery</h1>
+        <p>Take a peek inside our kitchen, dishes, and dining experience</p>
+    </div>
+
+    <div class="dish">
+        <img src="images/Pomegranate Salad.jpg" alt="Image 1">
+        <p><strong>Pomegranate Salad</strong> is a vibrant and refreshing dish made with a mix of fresh <br>greens, juicy pomegranate seeds, crisp apple slices, and creamy feta cheese. <br>It's lightly dressed with a tangy vinaigrette, bringing together sweet and<br> savory flavors in every bite. This salad is not only delicious but also <br>rich in antioxidants and perfect as a light appetizer or side dish.</p>
+
+    </div>
+
+    <h1 style="margin: 40px 40px 40px 40px; text-align: center;">Restaurant interior & exterior</h1>
+    <div class="image-items">
+        <div class="image-item">
+            <img src="images/Restaurant interior.jpg" alt="Image 1">
+            
+        </div>
+        <div class="image-item">
+            <img src="images/Restaurant interior & exterior.jpg" alt="Image 2">
+            
+        </div>
+    </div>
+
+
+    <h1 style="margin: 40px 40px 40px 40px; text-align: center;">Events & celebrations</h1>
+    <div class="image-items">
+        <div class="image-item">
+            <img src="images/g.jpg" alt="Image 1">
+            
+        </div>
+        <div class="image-item">
+            <img src="images/c.jpg" alt="Image 2">
+            
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+        <div class="footer-overlay">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Crispy Kitchen</h3>
+                    <p>Delicious food, crafted with love. Visit us for the best dining experience in town.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Openning Hours</h3>
+                    <p>Satarday-Fraiday</p>
+                    <p>10:00 AM - 11:00 PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: info@crispykitchen.com</p>
+                    <p>Phone: +20 1026688909</p>
+                    <p>Address: 123 Flavor Street, Maadi, Cairo</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crispy Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

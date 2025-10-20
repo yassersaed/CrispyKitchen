@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>contact</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body {
+            background-color: whitesmoke;
+        }
+
+        /* Header Section */
+        .site-header {
+            position: relative;
+            background-image: url('images/header/rod-long-I79Pgmhmy5M-unsplash.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .custom-container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .text-white {
+            color: white;
+        }
+
+        .site-header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .site-header strong {
+            font-size: 18px;
+        }
+
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+
+
+        .site-header .custom-container {
+            position: relative;
+            z-index: 1;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+        
+        td {
+            padding: 12px;
+            border: 1px solid whitesmoke;
+        }
+        
+        td:first-child {
+            font-weight: bold;
+            width: 30%;
+            background-color: whitesmoke;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+        
+        button {
+            background-color: black;
+            color: white;
+            font-size: 15px;
+            width: 150px;
+            height: 40px;
+            margin-left: 150px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-custom">
+        <div class="logo">Crispy Kitchen</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="story.html">Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="updates.html">Our Updates</a>
+            <a href="ourchief.html">Our Chief</a>
+            <a href="career.html">Career</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <a href="Reservation.html">
+            <button class="btn-reserve">Reserve Now</button>
+        </a>
+    </header>
+
+    <!--  Header -->
+    <header class="site-header site-news-header">
+        <div class="custom-container">
+            <div class="custom-row">
+                <div class="custom-col">
+                    <h1 class="text-white">Say Hi</h1>
+                    <strong class="text-white">
+                        We are happy to get in touch with you
+                    </strong>
+                </div>
+            </div>
+        </div>
+        <div class="overlay"></div>
+    </header>
+
+    <div>
+        <h1 style="font-size: 60px; margin-left: 120px;">
+            Leave a message
+        </h1>
+    </div>
+
+    <table>
+        <tr>
+            <td>Full Name</td>
+            <td><input type="text" placeholder="Your Name"></td>
+        </tr>
+        <tr>
+            <td>Phone Number</td>
+            <td><input type="tel" placeholder="123-456-7890"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="email" placeholder="Your Email"></td>
+        </tr>
+        <tr>
+            <td>Message</td>
+            <td><textarea rows="4" placeholder="Your Message"></textarea></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <button type="submit">SEND</button>
+            </td>
+        </tr>
+    </table>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer-custom" style="margin-top: 40px;">
+        <div class="footer-overlay">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Crispy Kitchen</h3>
+                    <p>Delicious food, crafted with love. Visit us for the best dining experience in town.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Openning Hours</h3>
+                    <p>Satarday-Fraiday</p>
+                    <p>10:00 AM - 11:00 PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: info@crispykitchen.com</p>
+                    <p>Phone: +20 1026688909</p>
+                    <p>Address: 123 Flavor Street, Maadi, Cairo</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crispy Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

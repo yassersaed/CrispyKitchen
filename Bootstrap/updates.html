@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Updates</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: whitesmoke;
+        }
+
+        /* Navbar */
+        .navbar-custom {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 26px;
+            color: black;
+        }
+
+        .navbar-custom nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #666;
+            font-weight: 500;
+            font-size: 18px;
+        }
+
+        .navbar-custom nav a.active {
+            color: red;
+        }
+
+        .btn-reserve {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+        }
+
+
+        /* Header Section */
+        .site-header {
+            position: relative;
+            background-image: url('images/update-header.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .custom-container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .text-white {
+            color: white;
+        }
+
+        .site-header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .site-header strong {
+            font-size: 18px;
+        }
+
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+
+
+        .site-header .custom-container {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Footer */
+        .footer-custom {
+            position: relative;
+            background-image: url('images/footer.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .footer-overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1 1 300px;
+            margin: 20px;
+        }
+
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 15px;
+            font-family: Arial;
+            font-weight: bolder;
+            font-size: 25px;
+        }
+
+        .footer-section p {
+            margin-bottom: 10px;
+            font-weight: lighter;
+            font-size: medium;
+            font-family: Arial;
+        }
+
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #666;
+            padding-top: 15px;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        .image-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .image-items {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            transition: all 0.4s;
+        }
+
+        .image-items img {
+            width: 600px;
+            height: auto;
+            object-fit: cover;
+            transition: all 0.4s;
+        }
+
+        .image-row img {
+            width: 400px;
+            height: auto;
+            object-fit: cover;
+            transition: all 0.4s;
+        }
+        .image-items img:hover,
+        .image-row img:hover{
+            transform: scale(0.9);
+        }
+
+
+        .image-row .caption,
+        .image-items .caption {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 100px;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: Arial;
+            font-size: 30px;
+            transition: color 0.3s ease;
+        }
+
+        .image-row .caption:hover,
+        .image-items .caption:hover {
+            color: red;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-custom">
+        <div class="logo">Crispy Kitchen</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="story.html">Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="updates.html" class="active">Our Updates</a>
+            <a href="ourchief.html">Our Chief</a>
+            <a href="career.html">Career</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="Reservation.html">
+            <button class="btn-reserve">Reserve Now</button>
+        </a>
+    </header>
+
+    <!-- News & Events Header -->
+    <header class="site-header site-news-header">
+        <div class="custom-container">
+            <div class="custom-row">
+                <div class="custom-col">
+                    <h1 class="text-white">News &amp; Events</h1>
+                    <strong class="text-white">
+                        our latest updates, news, events and special promotions
+                    </strong>
+                </div>
+            </div>
+        </div>
+        <div class="overlay"></div>
+    </header>
+    <h1 style="color: black; font-family: Arial; margin-left: 130px; margin-top: 50px; font-size: 45px;">Last Updates
+    </h1>
+    <div class="image-items">
+        <div class="image-item">
+            <img src="images/news/Healthy life style and happy living.jpg" alt="Image 1">
+            <a href="news.html" class=" caption">Healthy life style and happy living</a>
+        </div>
+        <div class="image-item">
+            <img src="images/news/How to make a healthy meal.jpg" alt="Image 2">
+            <a href="news.html" class=" caption">How to make a healty meal</a>
+        </div>
+    </div>
+
+    <h1 style="color: black; font-family: Arial; margin-left: 130px; font-size: 45px;">News &amp; Events</h1>
+
+    <div class="image-row">
+
+        <div class="image-card">
+            <img src="images/news/Is Coconut good for you.jpg" alt="Image 1">
+            <a href="news.html" class=" caption">Is Coconut good for your <br>health?</a>
+        </div>
+        <div class="image-card">
+            <img src="images/news/Salmon Steak Noodle.jpg" alt="Image 1">
+            <a href="news.html" class=" caption">Salmon Steak Noodle</a>
+        </div>
+        <div class="image-card">
+            <img src="images/news/Making a healthy salad.jpg" alt="Image 1">
+            <a href="news.html" class=" caption">Making a healthy salad</a>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+        <div class="footer-overlay">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Crispy Kitchen</h3>
+                    <p>Delicious food, crafted with love. Visit us for the best dining experience in town.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Openning Hours</h3>
+                    <p>Satarday-Fraiday</p>
+                    <p>10:00 AM - 11:00 PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: info@crispykitchen.com</p>
+                    <p>Phone: +20 1026688909</p>
+                    <p>Address: 123 Flavor Street, Maadi, Cairo</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crispy Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>menu</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body {
+            background-color: whitesmoke;
+        }
+
+
+        .label {
+            margin-left: 120px;
+            font-size: 40px;
+            font-weight: bolder;
+        }
+
+
+        /* NEWS & EVENTS SECTION */
+        .news-events {
+            padding: 100px 20px 60px;
+            background-color: #f8f8f8;
+        }
+
+        .news-title {
+            color: black;
+            font-family: Arial;
+            font-size: 55px;
+            font-weight: bolder;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .image-row,
+        .image-items {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .image-card,
+        .image-cd {
+            text-align: center;
+            transition: all 0.4s;
+        }
+
+        .image-row img,
+        .image-items img {
+            width: 600px;
+            height: 400px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .image-card img,
+        .image-cd img {
+            width: 400px;
+            height: 400px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        /* Zoom-out on hover */
+        .image-row img:hover,
+        .image-items img:hover,
+        .image-card img:hover,
+        .image-cd img:hover {
+            transform: scale(0.9);
+        }
+
+        .caption {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            text-align: left;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 30px;
+            font-family: Arial;
+            transition: color 0.3s ease;
+        }
+
+        .caption:hover {
+            color: red;
+        }
+
+        .price-circle {
+            background: white;
+            color: #f6a700;
+            font-weight: bold;
+            padding: 8px 14px;
+            border-radius: 40%;
+            font-size: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            width: 90px;
+            margin-top: 20px;
+        }
+
+        .rating-line {
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+
+        .rating {
+            font-weight: bold;
+        }
+
+        .stars {
+            color: #f6a700;
+            font-size: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .review-count {
+            color: gray;
+        }
+
+        /* Optional: Change product name color on hover */
+        .image-cd .product-name:hover {
+            color: skyblue;
+        }
+
+        /* Header Section */
+        .site-header {
+            position: relative;
+            background-image: url('images/header/luisa-brimble-aFzg83dvnAI-unsplash.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .custom-container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .text-white {
+            color: white;
+        }
+
+        .site-header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .site-header strong {
+            font-size: 18px;
+        }
+
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+
+
+        .site-header .custom-container {
+            position: relative;
+            z-index: 1;
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-custom">
+        <div class="logo">Crispy Kitchen</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="story.html">Story</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="updates.html">Our Updates</a>
+            <a href="ourchief.html">Our Chief</a>
+            <a href="career.html">Career</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="Reservation.html">
+            <button class="btn-reserve">Reserve Now</button>
+        </a>
+    </header>
+
+    <!--  Header -->
+    <header class="site-header site-news-header">
+        <div class="custom-container">
+            <div class="custom-row">
+                <div class="custom-col">
+                    <h1 class="text-white">Our Menus</h1>
+                    <strong class="text-white">
+                        Perfect for all Breakfast, Lunch and Dinner
+                    </strong>
+                </div>
+            </div>
+        </div>
+        <div class="overlay"></div>
+    </header>
+
+    <!-- menus -->
+    <section class="news-events">
+        <h1 class="label">Breakfast Menu</h1>
+        <div class="image-row">
+            <div class="image-card">
+                <img src="images/breakfast/1.jpg" alt="Image 1">
+                <div class="caption-box">
+                    <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                        <h5 class="product-name" style="font-size: 30px;">Morning Fresh <span class="price-circle"
+                                style="margin-left: 20px;">170 EGP</span></h5>
+                    </div>
+                    <div class="rating-line">
+                        <span class="rating">4.3/5</span>
+                        <span class="stars">
+                            ⭐⭐⭐⭐☆
+                        </span>
+                        <span class="review-count">102 Reviews</span>
+                    </div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images/breakfast/3.jpg" alt="Image 2">
+                <div class="caption-box">
+                    <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                        <h5 class="product-name" style="font-size: 30px;">Baked Creamy <span class="price-circle"
+                                style="margin-left: 20px;">250 EGP</span></h5>
+                    </div>
+                    <div class="rating-line">
+                        <span class="rating">4.3/5</span>
+                        <span class="stars">
+                            ⭐⭐⭐⭐☆
+                        </span>
+                        <span class="review-count">500 Reviews</span>
+                    </div>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="images/breakfast/Burger.jpg" alt="Image 3">
+                <div class="caption-box">
+                    <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                        <h5 class="product-name" style="font-size: 30px;">Burger Set <span class="price-circle"
+                                style="margin-left: 20px;">250 EGP</span></h5>
+                    </div>
+                    <div class="rating-line">
+                        <span class="rating">4.3/5</span>
+                        <span class="stars">
+                            ⭐⭐⭐⭐☆
+                        </span>
+                        <span class="review-count">102 Reviews</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="news-events">
+            <h1 class="news-title"></h1>
+            <section class="news-events">
+                <h1 class="label" style="margin-left: 90px;">Lunch Menu</h1>
+                <div class="image-items">
+                    <div class="image-item">
+                        <img src="images/lunch/louis-hansel-rheOvfxOlOA-unsplash.jpg" alt="Image 1">
+                        <div class="caption-box">
+                            <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                                <h5 class="product-name" style="font-size: 30px;">Super Steak Set <span class="price-circle"
+                                        style="margin-left: 20px;">450 EGP</span></h5>
+                            </div>
+                            <div class="rating-line">
+                                <span class="rating">4.3/5</span>
+                                <span class="stars">
+                                    ⭐⭐⭐⭐☆
+                                </span>
+                                <span class="review-count">102 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-item">
+                        <img src="images/lunch/louis-hansel-cH5IPjaAYyo-unsplash.jpg" alt="Image 2">
+                        <div class="caption-box">
+                            <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                                <h5 class="product-name" style="font-size: 30px;">Bread & Steak Set <span class="price-circle"
+                                        style="margin-left: 20px;">45 EGP</span></h5>
+                            </div>
+                            <div class="rating-line">
+                                <span class="rating">4.3/5</span>
+                                <span class="stars">
+                                    ⭐⭐⭐⭐☆
+                                </span>
+                                <span class="review-count">102 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+            <!-- menus -->
+            <section class="news-events">
+                <h1 class="label" style="margin-left: 80px;">Dinner Menu</h1>
+                <div class="image-row">
+                    <div class="image-card">
+                        <img src="images/dinner/1.jpg" alt="Image 1">
+                        <div class="caption-box">
+                            <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                                <h5 class="product-name" style="font-size: 30px;">Salmon Set <span
+                                        class="price-circle" style="margin-left: 20px;">$12.50</span></h5>
+                            </div>
+                            <div class="rating-line">
+                                <span class="rating">4.3/5</span>
+                                <span class="stars">
+                                    ⭐⭐⭐⭐☆
+                                </span>
+                                <span class="review-count">102 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/dinner/seefood.jpg" alt="Image 2">
+                        <div class="caption-box">
+                            <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                                <h5 class="product-name" style="font-size: 30px;">Seafood Set <span
+                                        class="price-circle" style="margin-left: 20px;">650 EGP</span></h5>
+                            </div>
+                            <div class="rating-line">
+                                <span class="rating">4.3/5</span>
+                                <span class="stars">
+                                    ⭐⭐⭐⭐☆
+                                </span>
+                                <span class="review-count">500 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/dinner/steak.jpg" alt="Image 3">
+                        <div class="caption-box">
+                            <div class="caption-header" style="text-align: left; margin-top: 20px ;">
+                                <h5 class="product-name" style="font-size: 30px;">Premium Steak <span class="price-circle"
+                                        style="margin-left: 20px;">450 EGP</span></h5>
+                            </div>
+                            <div class="rating-line">
+                                <span class="rating">4.3/5</span>
+                                <span class="stars">
+                                    ⭐⭐⭐⭐☆
+                                </span>
+                                <span class="review-count">102 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="footer-custom" style="margin-top: 40px;">
+                    <div class="footer-overlay">
+                        <div class="footer-container">
+                            <div class="footer-section">
+                                <h3>Crispy Kitchen</h3>
+                                <p>Delicious food, crafted with love. Visit us for the best dining experience in town.
+                                </p>
+                            </div>
+
+                            <div class="footer-section">
+                                <h3>Openning Hours</h3>
+                                <p>Satarday-Fraiday</p>
+                                <p>10:00 AM - 11:00 PM</p>
+                            </div>
+
+                            <div class="footer-section">
+                                <h3>Contact Us</h3>
+                                <p>Email: info@crispykitchen.com</p>
+                                <p>Phone: +20 1026688909</p>
+                                <p>Address: 123 Flavor Street, Maadi, Cairo</p>
+                            </div>
+                        </div>
+
+                        <div class="footer-bottom">
+                            <p>&copy; 2025 Crispy Kitchen. All rights reserved.</p>
+                        </div>
+                    </div>
+                </footer>
+</body>
+
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Our Chief</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: whitesmoke;
+        }
+
+        /* Navbar */
+        .navbar-custom {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 26px;
+            color: black;
+        }
+
+        .navbar-custom nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #666;
+            font-weight: 500;
+            font-size: 18px;
+        }
+
+        .navbar-custom nav a.active {
+            color: red;
+        }
+
+        .btn-reserve {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+        }
+
+        /* Footer */
+        .footer-custom {
+            position: relative;
+            background-image: url('images/footer.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .footer-overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1 1 300px;
+            margin: 20px;
+        }
+
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 15px;
+            font-family: Arial;
+            font-weight: bolder;
+            font-size: 25px;
+        }
+
+        .footer-section p {
+            margin-bottom: 10px;
+            font-weight: lighter;
+            font-size: medium;
+            font-family: Arial;
+        }
+
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #666;
+            padding-top: 15px;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        .chief-container h1 {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 40px;
+            color: black;
+            margin-right: 50px;
+        }
+
+        .image-row {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .image-row img {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+
+        }
+
+        .chief-container .caption {
+            text-align: center;
+            font-size: 40px;
+            color: black;
+            margin-top: 10px;
+            font-weight: bolder;
+        }
+
+        .chief-container p {
+            text-align: center;
+            font-size: 20px;
+            color: black;
+            margin: 20px auto;
+            font-weight: lighter;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-custom">
+        <div class="logo">Crispy Kitchen</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="story.html">Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="updates.html">Our Updates</a>
+            <a href="ourchief.html" class="active">Our Chief</a>
+            <a href="career.html">Career</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="Reservation.html">
+            <button class="btn-reserve">Reserve Now</button>
+        </a>
+    </header>
+
+    <div class="chief-container">
+        <h1>Meet Our Chief</h1>
+        <div class="image-row">
+            <img src="images/chief.jpg" alt="Our Chief">
+        </div>
+        <div class="caption">Chef John Doe</div>
+        <p>Chef John Doe is a world-class culinary expert known for his creativity and precision in the kitchen. With
+        </p>
+        <p>years of experience in fine dining, he specializes in crafting delicious dishes that blend tradition with</p>
+        <p>innovation. His passion for cooking, attention to detail, and love for fresh ingredients make every meal</p>
+        <p>unforgettable. Some of his favorite dishes to prepare include grilled salmon with lemon butter sauce,</p>
+        <p>creamy mushroom risotto, and classic beef Wellington.</p>
+
+        <div class="image-row">
+            <img src="images/maria.jpg" alt="Our Chief">
+        </div>
+        <div class="caption">Chef Maria Rossi</div>
+        <p>Chef Maria Rossi is a talented and passionate chef with a love for Mediterranean cuisine. She is known for
+        </p>
+        <p>her ability to create flavorful, healthy dishes using fresh, seasonal ingredients. With over a decade of</p>
+        <p>experience in top restaurants, Chef Maria brings a unique blend of tradition and modern flair to every</p>
+        <p>plate. Her favorite dishes to prepare include seafood paella, roasted vegetable lasagna, and lemon herb</p>
+        <p>grilled chicken.</p>
+    </div>
+
+
+    <form style="text-align: center; margin-bottom: 60px;">
+        <div>
+            <h2 style="text-align: center; font-size: 40px; font-family: Arial; color: black; font-weight: bolder;">
+                Leave a Comment</h2>
+            <input type="text"style="width: 800px; height: 100px ;">
+        </div>
+        <button type="submit"
+            style=" margin-top: 40px; width: 200px; height: 50px; background-color: black; color: white; border: none; font-size: 20px; font-weight: bold; border-radius: 5px; cursor: pointer;">Submit</button>
+    </form>
+</body>
+
+
+<!-- Footer -->
+<footer class="footer-custom">
+    <div class="footer-overlay">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Crispy Kitchen</h3>
+                <p>Delicious food, crafted with love. Visit us for the best dining experience in town.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Openning Hours</h3>
+                <p>Satarday-Fraiday</p>
+                <p>10:00 AM - 11:00 PM</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@crispykitchen.com</p>
+                <p>Phone: +20 1026688909</p>
+                <p>Address: 123 Flavor Street, Maadi, Cairo</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Crispy Kitchen. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+</body>
+
+</html>

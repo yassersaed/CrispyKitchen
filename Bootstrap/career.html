@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <title> Career</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: whitesmoke;
+        }
+
+        /* Navbar */
+.navbar-custom {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 26px;
+    color: black;
+}
+
+.navbar-custom nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.navbar-custom nav a.active {
+    color: red;
+}
+
+.btn-reserve {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+}
+
+/* Overlay Text */
+.video-overlay {
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1.2;
+    font-family: Arial, sans-serif;
+}
+
+        /* Footer */
+        .footer-custom {
+            position: relative;
+            background-image: url('images/footer.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .footer-overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 50px 20px 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .footer-section {
+            flex: 1 1 300px;
+            margin: 20px;
+        }
+
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 15px;
+            font-family: Arial;
+            font-weight: bolder;
+            font-size: 25px;
+        }
+
+        .footer-section p {
+            margin-bottom: 10px;
+            font-weight: lighter;
+            font-size: medium;
+            font-family: Arial;
+        }
+
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #666;
+            padding-top: 15px;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        .paragraph p,
+        ul {
+            text-align: left;
+            font-size: 25px;
+            color: #333;
+            font-weight: lighter;
+        }
+
+        .apply-form {
+            text-align: center;
+            font-size: 20px;
+
+        }
+
+        .apply-form table {
+            text-align: left;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar-custom">
+        <div class="logo">Crispy Kitchen</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="story.html">Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="updates.html">Our Updates</a>
+            <a href="ourchief.html">Our Chief</a>
+            <a href="career.html" class="active">Career</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="Reservation.html">
+            <button class="btn-reserve">Reserve Now</button>
+        </a>
+    </header>
+
+    <div class="paragraph">
+        <h1 style="margin-top: 40px;"> Welcome to our career page</h1>
+        <p>Join the Crispy Kitchen family and be part of a passionate team that delivers exceptional dining experiences
+        </p>
+        <p>every day! We’re always looking for talented, motivated individuals who love food and hospitality.</p>
+
+        <h1>Why Work With Us?</h1>
+        <ul>
+            <li>Friendly and supportive work environment</li>
+            <li>Competitive salary and tips</li>
+            <li>Employee meals and discounts</li>
+            <li>Training and career growth opportunities</li>
+            <li>Flexible working hours</li>
+        </ul>
+
+        <h1>Available Jobs</h1>
+        <ul>
+            <li>Line Cook</li>
+            <li>Sous Chef</li>
+            <li>Restaurant Manager</li>
+        </ul>
+
+        <h1> How to apply?</h1>
+        <form class="apply-form">
+            <table align="center">
+                <tbody>
+                    <tr>
+
+                        <td><label for="fistname">First Name:</label></td>
+                        <td><input type="text" id="fistname" name="FristName" placeholder="First name" required></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td><label for="Lastname">Last Name:</label></td>
+                        <td><input type="text" id="Lastname" name="LastName" placeholder="Last name" required></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td><label>Email:</label></td>
+                        <td><input type="email" placeholder="Email Address" required></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td><label>Phone Number:</label></td>
+                        <td><input type="tel" placeholder="Phone number" required></td>
+
+                    </tr>
+
+
+                    <tr>
+                        <td><label>Select Position</label></td>
+                        <td>
+                            <select>
+                                <option value="">Select Position</option>
+                                <option>Chef</option>
+                                <option>Waiter</option>
+                                <option>Manager</option>
+                            </select>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td rowspan="2"><label>Gender</label></td>
+                        <td style="font-size: 15px;"><input type="radio" name="gender" value="1">Male</td>
+                    </tr>
+
+                    <tr>
+                        <td style="font-size: 15px;"><input type="radio" name="gender" value="2">Female</td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="description">Description</label></td>
+                        <td><textarea id="description" name="Description" rows="4" cols="30"
+                                placeholder="Tell us about yourself..."></textarea></td>
+                    </tr>
+
+                    <tr>
+                        <td>CV</td>
+                        <td>
+                            <input type="file" accept=".pdf,.doc">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2" align="center">
+                            <input type="submit" value="Submit"
+                                style="background-color: black; color: white; margin-top: 20px;">
+                        </td>
+                    </tr>
+
+
+                </tbody>
+            </table>
+        </form>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+        <div class="footer-overlay">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Crispy Kitchen</h3>
+                    <p>Delicious food, crafted with love. Visit us for the best dining experience in town.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Openning Hours</h3>
+                    <p>Satarday-Fraiday</p>
+                    <p>10:00 AM - 11:00 PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: info@crispykitchen.com</p>
+                    <p>Phone: +20 1026688909</p>
+                    <p>Address: 123 Flavor Street, Maadi, Cairo</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crispy Kitchen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
